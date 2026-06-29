@@ -59,10 +59,9 @@ NYTIMES_API_KEY=your_nytimes_api_key
 ```
 
 Update the database credentials if necessary.
-
 ---
 
-### 3. Build and start Docker
+### **3. Build and Start Docker**
 
 ```bash
 docker compose up -d --build
