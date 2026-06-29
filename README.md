@@ -42,6 +42,20 @@ cd news-aggregator
 
 ```bash
 cp .env.example .env
+
+Open your `.env` file and add your news provider API keys:
+
+```env
+NEWS_API_BASE_URL=https://newsapi.org/v2
+NEWS_API_KEY=your_newsapi_key
+NEWSAPI_COUNTRY=us
+
+GUARDIAN_BASE_URL=https://content.guardianapis.com
+GUARDIAN_API_KEY=your_guardian_api_key
+
+NYTIMES_BASE_URL=https://api.nytimes.com/svc
+NYTIMES_API_KEY=your_nytimes_api_key
+```
 ```
 
 Update the database credentials if necessary.
