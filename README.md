@@ -34,7 +34,7 @@ A Laravel-based REST API that aggregates news articles from multiple external pr
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/reesav/news-aggregator-project.git
 cd news-aggregator
 ```
 
