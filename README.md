@@ -42,6 +42,7 @@ cd news-aggregator
 
 ```bash
 cp .env.example .env
+```
 
 Open your `.env` file and add your news provider API keys:
 
@@ -56,12 +57,12 @@ GUARDIAN_API_KEY=your_guardian_api_key
 NYTIMES_BASE_URL=https://api.nytimes.com/svc
 NYTIMES_API_KEY=your_nytimes_api_key
 ```
-```
 
 Update the database credentials if necessary.
+
 ---
 
-### **3. Build and Start Docker**
+### 3. Build and Start Docker
 
 ```bash
 docker compose up -d --build
